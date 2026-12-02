@@ -143,6 +143,29 @@ nav{position:relative}
  #cursorGlow{display:none}
 }
 
+
+/* MANI ARCADE */
+.arcade-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.game-card{border:1px solid #ffffff18;border-radius:20px;padding:20px;background:linear-gradient(145deg,#151522,#090910);box-shadow:inset 0 1px #ffffff0b;min-width:0}
+.game-card h3{margin:0 0 7px;font-size:1.12rem}.game-card>p{margin:0 0 15px;color:var(--muted);font-size:.84rem;line-height:1.8}
+.game-screen{background:#05050b;border:1px solid #ffffff18;border-radius:14px;padding:12px;min-height:180px;display:grid;place-items:center;overflow:hidden}
+#snakeCanvas{width:100%;max-width:280px;aspect-ratio:1;display:block;background:#090e18;border:1px solid #00d9ff44;border-radius:8px;touch-action:none}
+.game-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;align-items:center}
+.game-btn{border:1px solid #00d9ff55;border-radius:10px;padding:9px 13px;background:#00d9ff12;color:#eafaff;font:inherit;font-size:.82rem;cursor:pointer}
+.game-btn:hover{background:#00d9ff27}.game-status{color:var(--cyan);font-size:.82rem;margin-top:10px;min-height:24px}
+.ttt-board{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;width:min(100%,210px)}
+.ttt-cell{aspect-ratio:1;border:1px solid #9b5cff66;border-radius:10px;background:#9b5cff10;color:#fff;font-size:2rem;font-weight:900;cursor:pointer}
+.ttt-cell:disabled{cursor:default;opacity:.9}.ttt-cell.x{color:var(--cyan);text-shadow:0 0 16px var(--cyan)}.ttt-cell.o{color:var(--pink);text-shadow:0 0 16px var(--pink)}
+.reaction-pad{width:100%;min-height:150px;border:1px dashed #00d9ff66;border-radius:12px;background:linear-gradient(135deg,#00d9ff0b,#9b5cff12);color:#fff;font:inherit;font-weight:800;font-size:1.05rem;cursor:pointer;padding:15px}
+.reaction-pad.waiting{background:#ffb02018;border-color:#ffb020;color:#ffd27c}
+.reaction-pad.ready{background:#20f5ad20;border-color:#20f5ad;color:#20f5ad;box-shadow:0 0 28px #20f5ad22}
+.snake-controls{display:grid;grid-template-columns:repeat(3,42px);gap:5px;justify-content:center;margin:10px auto 0}
+.snake-controls button{height:38px;border:1px solid #00d9ff44;background:#00d9ff12;color:#fff;border-radius:9px;font-size:1rem}
+.snake-controls button:nth-child(1){grid-column:2}
+.snake-controls button:nth-child(2){grid-column:1;grid-row:2}.snake-controls button:nth-child(3){grid-column:2;grid-row:2}.snake-controls button:nth-child(4){grid-column:3;grid-row:2}
+@media(max-width:850px){.arcade-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:580px){.arcade-grid{grid-template-columns:1fr}.game-card{padding:16px}}
+
 </style>
 </head>
 <body>
@@ -152,7 +175,7 @@ nav{position:relative}
   <div class="navlinks"><a href="#services">مهارت‌ها</a><a href="#about">درباره من</a><a href="#works">نمونه‌کارها</a><a href="#contact">ارتباط</a></div>
   <a class="navcta" href="#contact">شروع همکاری ↗</a>
   <button class="mobile-menu-btn" id="menuToggle" aria-label="باز کردن منو" aria-expanded="false">☰</button>
-  <div class="mobile-menu" id="mobileMenu"><a href="#services">مهارت‌ها</a><a href="#about">درباره من</a><a href="#works">نمونه‌کارها</a><a href="#skills">توانایی‌ها</a><a href="#pricing">خدمات و پکیج‌ها</a><a href="#contact">ارتباط و سفارش</a></div>
+  <div class="mobile-menu" id="mobileMenu"><a href="#services">مهارت‌ها</a><a href="#about">درباره من</a><a href="#works">نمونه‌کارها</a><a href="#skills">توانایی‌ها</a><a href="#pricing">خدمات و پکیج‌ها</a><a href="#arcade">بازی‌ها 🎮</a><a href="#contact">ارتباط و سفارش</a></div>
 </nav>
 </header>
 <main>
@@ -205,6 +228,51 @@ nav{position:relative}
     <article class="price-card featured reveal"><span class="price-label">02 / MOTION</span><h3>لوگوموشن</h3><p>تبدیل هویت برند به یک حرکت چشم‌نواز.</p><ul><li>حرکت و انیمیشن لوگو</li><li>افکت‌های نور و ترنزیشن</li><li>خروجی ویدئویی توافق‌شده</li></ul><a class="btn btn-primary" href="#order">درخواست سفارش ↗</a></article>
     <article class="price-card reveal"><span class="price-label">03 / WEB</span><h3>طراحی وب‌سایت</h3><p>یک حضور آنلاین مدرن، سریع و واکنش‌گرا.</p><ul><li>طراحی متناسب با برند</li><li>نسخه موبایل و دسکتاپ</li><li>پیاده‌سازی HTML و CSS</li></ul><a class="btn btn-ghost" href="#order">درخواست سفارش ↗</a></article>
   </div>
+</section>
+
+
+<section class="wrap extra-section" id="arcade">
+  <div class="section-head reveal">
+    <span class="kicker">MANI ARCADE / MINI GAMES</span>
+    <h2>وقت یه استراحت و بازیه! 🎮</h2>
+    <p>سه بازی کوچک که مستقیم داخل سایت اجرا می‌شن؛ بدون نصب و بدون خروج از صفحه.</p>
+  </div>
+  <div class="arcade-grid">
+    <article class="game-card reveal">
+      <h3>🐍 مار نئونی</h3>
+      <p>با کلیدهای جهت‌دار یا دکمه‌های لمسی حرکت کن، خوراکی‌ها رو جمع کن و رکورد بزن.</p>
+      <div class="game-screen">
+        <canvas id="snakeCanvas" width="240" height="240" aria-label="بازی مار"></canvas>
+      </div>
+      <div class="game-actions"><button class="game-btn" id="snakeStart">شروع / شروع دوباره</button><span class="game-status" id="snakeScore">امتیاز: ۰</span></div>
+      <div class="snake-controls" aria-label="کنترل لمسی مار">
+        <button data-dir="up" aria-label="بالا">↑</button><button data-dir="left" aria-label="چپ">←</button><button data-dir="down" aria-label="پایین">↓</button><button data-dir="right" aria-label="راست">→</button>
+      </div>
+    </article>
+    <article class="game-card reveal">
+      <h3>⭕ دوز دو نفره</h3>
+      <p>با دوستت روی یک دستگاه بازی کن. اولین نفر که سه علامت پشت سر هم بسازه برنده‌ست.</p>
+      <div class="game-screen">
+        <div class="ttt-board" id="tttBoard">
+          <button class="ttt-cell" data-i="0" aria-label="خانه ۱"></button><button class="ttt-cell" data-i="1" aria-label="خانه ۲"></button><button class="ttt-cell" data-i="2" aria-label="خانه ۳"></button>
+          <button class="ttt-cell" data-i="3" aria-label="خانه ۴"></button><button class="ttt-cell" data-i="4" aria-label="خانه ۵"></button><button class="ttt-cell" data-i="5" aria-label="خانه ۶"></button>
+          <button class="ttt-cell" data-i="6" aria-label="خانه ۷"></button><button class="ttt-cell" data-i="7" aria-label="خانه ۸"></button><button class="ttt-cell" data-i="8" aria-label="خانه ۹"></button>
+        </div>
+      </div>
+      <div class="game-actions"><button class="game-btn" id="tttReset">بازی جدید</button></div>
+      <div class="game-status" id="tttStatus" aria-live="polite">نوبت بازیکن X</div>
+    </article>
+    <article class="game-card reveal">
+      <h3>⚡ تست سرعت واکنش</h3>
+      <p>روی شروع بزن، صبر کن تا صفحه سبز بشه و در سریع‌ترین زمان ممکن کلیک کن!</p>
+      <div class="game-screen">
+        <button class="reaction-pad" id="reactionPad">برای شروع کلیک کن</button>
+      </div>
+      <div class="game-actions"><button class="game-btn" id="reactionStart">شروع آزمون</button></div>
+      <div class="game-status" id="reactionStatus" aria-live="polite">رکوردت رو ثبت کن!</div>
+    </article>
+  </div>
+  <p class="form-note" style="text-align:center;margin-top:18px">بازی‌ها صرفاً برای سرگرمی و نمایش توانایی ساخت تجربه‌های تعاملی با HTML، CSS و JavaScript ساخته شده‌اند.</p>
 </section>
 
 <section class="wrap" id="works">
@@ -287,6 +355,55 @@ document.getElementById('copyBrief').addEventListener('click',async()=>{
  try{await navigator.clipboard.writeText(brief);status.textContent='متن درخواست کپی شد؛ آن را در پیام‌رسان برای مانی بفرست.'}
  catch(e){status.textContent='مرورگر اجازه کپی نداد؛ متن را انتخاب و دستی کپی کن.'}
 });
+
+// MANI ARCADE: Snake
+(()=>{
+ const canvas=document.getElementById('snakeCanvas'); if(!canvas)return;
+ const ctx=canvas.getContext('2d'),size=12,cell=20;
+ let snake=[{x:6,y:6},{x:5,y:6},{x:4,y:6}],dir={x:1,y:0},next={x:1,y:0},food={x:9,y:6},score=0,timer=null,running=false;
+ const scoreEl=document.getElementById('snakeScore'),startBtn=document.getElementById('snakeStart');
+ const randFood=()=>{let p;do{p={x:Math.floor(Math.random()*size),y:Math.floor(Math.random()*size)}}while(snake.some(s=>s.x===p.x&&s.y===p.y));return p};
+ function draw(){
+  ctx.fillStyle='#090e18';ctx.fillRect(0,0,240,240);
+  ctx.strokeStyle='#ffffff0b';for(let i=0;i<=size;i++){ctx.beginPath();ctx.moveTo(i*cell,0);ctx.lineTo(i*cell,240);ctx.stroke();ctx.beginPath();ctx.moveTo(0,i*cell);ctx.lineTo(240,i*cell);ctx.stroke()}
+  ctx.fillStyle='#ff3ec9';ctx.shadowColor='#ff3ec9';ctx.shadowBlur=15;ctx.beginPath();ctx.arc(food.x*cell+10,food.y*cell+10,7,0,Math.PI*2);ctx.fill();ctx.shadowBlur=0;
+  snake.forEach((s,i)=>{ctx.fillStyle=i?'#0787a5':'#00e5ff';ctx.shadowColor='#00d9ff';ctx.shadowBlur=i?5:13;ctx.fillRect(s.x*cell+2,s.y*cell+2,16,16)});ctx.shadowBlur=0;
+ }
+ function stop(msg){clearInterval(timer);timer=null;running=false;scoreEl.textContent='امتیاز: '+score+' — '+msg}
+ function tick(){
+  dir=next;const head={x:snake[0].x+dir.x,y:snake[0].y+dir.y};
+  if(head.x<0||head.y<0||head.x>=size||head.y>=size||snake.some((s,i)=>i>0&&s.x===head.x&&s.y===head.y)){stop('باختی!');return}
+  snake.unshift(head);
+  if(head.x===food.x&&head.y===food.y){score++;food=randFood();scoreEl.textContent='امتیاز: '+score}else snake.pop();
+  draw();
+ }
+ function start(){clearInterval(timer);snake=[{x:6,y:6},{x:5,y:6},{x:4,y:6}];dir=next={x:1,y:0};score=0;food=randFood();running=true;scoreEl.textContent='امتیاز: ۰';draw();timer=setInterval(tick,145)}
+ function turn(d){if(d.x!==-dir.x||d.y!==-dir.y)next=d}
+ const dirs={ArrowUp:{x:0,y:-1},ArrowDown:{x:0,y:1},ArrowLeft:{x:-1,y:0},ArrowRight:{x:1,y:0},w:{x:0,y:-1},s:{x:0,y:1},a:{x:-1,y:0},d:{x:1,y:0}};
+ addEventListener('keydown',e=>{if(dirs[e.key]){e.preventDefault();turn(dirs[e.key])}});
+ document.querySelectorAll('.snake-controls button').forEach(b=>b.addEventListener('click',()=>{const map={up:{x:0,y:-1},down:{x:0,y:1},left:{x:-1,y:0},right:{x:1,y:0}};turn(map[b.dataset.dir])}));
+ startBtn.addEventListener('click',start);draw();
+})();
+
+// MANI ARCADE: Tic-tac-toe
+(()=>{
+ const cells=[...document.querySelectorAll('.ttt-cell')],status=document.getElementById('tttStatus');if(!cells.length)return;
+ let board=Array(9).fill(''),player='X',over=false;
+ const wins=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+ function reset(){board.fill('');player='X';over=false;cells.forEach(c=>{c.textContent='';c.disabled=false;c.classList.remove('x','o')});status.textContent='نوبت بازیکن X'}
+ cells.forEach((c,i)=>c.addEventListener('click',()=>{if(over||board[i])return;board[i]=player;c.textContent=player;c.classList.add(player.toLowerCase());const win=wins.find(line=>line.every(n=>board[n]===player));if(win){over=true;status.textContent='🎉 بازیکن '+player+' برنده شد!';cells.forEach(x=>x.disabled=true)}else if(board.every(Boolean)){over=true;status.textContent='مساوی شد! دوباره بازی کن.'}else{player=player==='X'?'O':'X';status.textContent='نوبت بازیکن '+player}}));
+ document.getElementById('tttReset').addEventListener('click',reset);
+})();
+
+// MANI ARCADE: Reaction test
+(()=>{
+ const pad=document.getElementById('reactionPad'),start=document.getElementById('reactionStart'),status=document.getElementById('reactionStatus');if(!pad)return;
+ let phase='idle',timeout=null,started=0,best=null;
+ function begin(){clearTimeout(timeout);phase='waiting';pad.className='reaction-pad waiting';pad.textContent='صبر کن... هنوز نه!';status.textContent='وقتی سبز شد سریع کلیک کن.';timeout=setTimeout(()=>{phase='ready';started=performance.now();pad.className='reaction-pad ready';pad.textContent='حالا کلیک کن!'},1200+Math.random()*2800)}
+ function hit(){if(phase==='waiting'){clearTimeout(timeout);phase='idle';pad.className='reaction-pad';pad.textContent='زود زدی! دوباره امتحان کن';status.textContent='باید صبر کنی تا سبز بشه.'}else if(phase==='ready'){const ms=Math.round(performance.now()-started);best=best===null?ms:Math.min(best,ms);phase='idle';pad.className='reaction-pad';pad.textContent=ms+' میلی‌ثانیه';status.textContent='زمان: '+ms+' ms | بهترین رکورد: '+best+' ms'}else{pad.textContent='اول روی شروع آزمون بزن';}}
+ start.addEventListener('click',begin);pad.addEventListener('click',hit);
+})();
+
 </script>
 </body>
 </html>
